@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EM ROU｜海外基金・每月現金流</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2EFE6;--card:#FCFBF8;--gold:#C58B35;--lgold:#E9D8B6;--ink:#20201E;--sub:#66645D;--dark:#11161C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#F2EFE6;--card:#FCFBF8;--ink:#20201E;--sub:#66645D}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:linear-gradient(160deg,#F7F2E4 0%,var(--bg) 45%,#EFE6CF 100%);background-color:var(--bg);color:var(--ink);font:400 16px/1.9 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:hidden}
+main{max-width:760px;margin:0 auto;padding:0 20px 120px}
+section{padding:56px 0 8px;border-top:1px solid var(--lgold)}
+.hero{border:0;padding-top:48px}
+.tag{font:700 13px/1.4 "Montserrat","Noto Sans TC",sans-serif;color:var(--gold);letter-spacing:.06em;margin:0 0 12px}
+h1,h2{font-family:"Noto Serif TC",serif;font-weight:900;line-height:1.45;margin:0 0 20px}
+h1{font-size:clamp(30px,8vw,44px)}h2{font-size:clamp(24px,6vw,32px)}
+.g{color:var(--gold)}
+.lead{color:var(--sub);font-size:17px}
+.card{background:var(--card);border-radius:20px;padding:22px;margin:20px 0;box-shadow:0 2px 14px rgba(80,60,20,.07)}
+.note{background:var(--lgold);border-radius:16px;padding:18px 20px;margin:16px 0}
+.quote{border-left:4px solid var(--gold);padding:6px 0 6px 16px;font-weight:700;margin:24px 0}
+.ph{border:1.5px dashed var(--gold);border-radius:14px;padding:14px 16px;color:var(--sub);background:rgba(233,216,182,.25);font-size:14px;margin:14px 0}
+.brand{display:flex;gap:16px;align-items:center;border-left:4px solid var(--gold)}
+.avatar{width:68px;height:68px;border-radius:50%;border:2px solid var(--gold);padding:3px;background:var(--lgold);flex:none;object-fit:cover}
+.brand b{font:700 20px "Montserrat",sans-serif}
+.dash{border-top:1.5px dashed var(--lgold);margin-top:16px;padding-top:14px}
+.big{font:900 30px "Noto Serif TC",serif;color:var(--gold)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.pill{border:1px solid var(--gold);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 18px;font:500 15px "Noto Sans TC",sans-serif;text-decoration:none}
+.pill b{color:var(--gold);font-family:"Montserrat",sans-serif}
+.acc{background:var(--card);border-radius:16px;margin:12px 0;box-shadow:0 2px 10px rgba(80,60,20,.06);overflow:hidden}
+.acc button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;padding:16px;cursor:pointer;font-weight:700}
+.acc button:focus-visible,.pill:focus-visible,.cta:focus-visible,.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ab{flex:none;width:36px;height:36px;border:1.5px solid var(--gold);border-radius:8px;color:var(--gold);display:grid;place-items:center;font:700 16px "Montserrat",sans-serif}
+.acc .t{flex:1}.pm{color:var(--gold);font-size:24px;font-weight:500}
+.body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.acc.open .body{grid-template-rows:1fr}
+.body>div{overflow:hidden}.inner{padding:0 16px 16px}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--lgold);border-radius:16px;overflow:hidden;text-align:center}
+th{background:var(--lgold);padding:12px 8px}td{padding:12px 8px;border-top:1px solid var(--lgold);font-family:"Montserrat","Noto Sans TC",sans-serif}
+.tw{overflow-x:auto}
+.dark{background:var(--dark);color:#fff;border:1.5px solid var(--gold);border-radius:20px;padding:22px;position:relative;margin:20px 0}
+.dark h3{margin:0 40px 10px 0;color:var(--lgold);font-size:16px}
+.dark p{margin:6px 0}
+.copy{position:absolute;top:14px;right:14px;background:var(--gold);color:var(--dark);border:0;border-radius:999px;padding:6px 16px;font:700 14px "Noto Sans TC",sans-serif;cursor:pointer}
+.data{display:grid;gap:10px;margin:14px 0}
+.data div{background:var(--card);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;gap:10px;border:1px solid var(--lgold)}
+.data b{color:var(--gold);font-family:"Montserrat","Noto Sans TC",sans-serif}
+.three{display:grid;gap:14px}
+.three .card{border-top:4px solid var(--gold);margin:0}
+.three b{display:block;color:var(--gold);font:900 22px "Noto Serif TC",serif}
+.three span{color:var(--sub)}
+.svc{margin:14px 0}.svc.main{border:2px solid var(--gold);border-left-width:6px}
+.badge{background:var(--gold);color:var(--dark);font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle}
+.svc h3{margin:0 0 6px;font:900 20px "Noto Serif TC",serif}
+.q{font:900 19px "Noto Serif TC",serif}.q span{color:var(--gold);margin-right:6px}
+.ck{list-style:none;padding:0;margin:0}.ck li{padding-left:34px;position:relative;margin:12px 0;font-weight:500}
+.ck li::before{content:"✔";position:absolute;left:0;top:0;color:var(--gold);font-weight:700}
+.cta{display:block;text-align:center;text-decoration:none;color:var(--ink);font-weight:900;background:linear-gradient(135deg,#F1DDA9,#C58B35);border-radius:999px;padding:16px 20px;box-shadow:0 6px 18px rgba(197,139,53,.35)}
+.float{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;z-index:20;transition:opacity .3s,transform .3s}
+.float.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+footer{background:var(--dark);color:#fff;text-align:center;padding:36px 20px calc(110px + env(safe-area-inset-bottom,0px))}
+footer a{color:var(--lgold)}footer small{display:block;max-width:640px;margin:16px auto 0;color:#bdb8a8;line-height:1.8}
+.toast{position:fixed;left:50%;top:calc(20px + env(safe-area-inset-top,0px));transform:translate(-50%,-80px);background:var(--dark);color:#fff;border-radius:999px;padding:8px 20px;transition:transform .3s;z-index:30}
+.toast.show{transform:translate(-50%,0)}
+@media(min-width:640px){.three{grid-template-columns:repeat(3,1fr)}.data{grid-template-columns:repeat(3,1fr)}.data div{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.body,.float,.toast{transition:none}}
+</style>
+</head>
+<body>
+<div class="toast" id="toast" role="status">已複製</div>
+<main>
+<section class="hero">
+  <p class="tag">海外基金・每月現金流</p>
+  <h1>每月有配息<br><span class="g">也要看錢從哪裡來</span></h1>
+  <p class="lead">別只看配息率，也要看配息來源與淨值變化。</p>
+  <p style="margin:0 0 12px">海外基金可以提供每月現金流，但配息率高，不代表投資報酬高。先了解錢從哪裡來，再一起看基金配置、淨值與自己的財務需求。</p>
+
+  <div class="card brand">
+    <img class="avatar" src="images/emrou.jpg" alt="EM ROU 個人形象照" width="68" height="68" loading="eager">
+    <div>
+      <b>EM ROU</b><br>女子SPA養護者｜財務顧問
+    </div>
+  </div>
+  <div class="card" style="margin-top:-8px;border-left:4px solid var(--gold)">
+    <b>從靠體力賺錢，到活化財務</b><br>協助你擁有健康體態以及自在的生活品質
+    <div class="dash"><span class="big">破萬人次</span>按摩服務經驗<br>女子身體養護 × 財商思維<br>陪伴女性建立經濟自主的能力。</div>
+  </div>
+
+  <p class="tag" style="margin-top:28px">這頁有</p>
+  <div class="pills">
+    <a class="pill" href="#s1"><b>配息的 4 種來源</b> ↓</a>
+    <a class="pill" href="#s2"><b>6 類基金比較</b> ↓</a>
+    <a class="pill" href="#s5"><b>2 個真實案例</b> ↓</a>
+  </div>
+</section>
+
+<section id="s1">
+  <p class="tag">01｜配息的四種來源</p>
+  <h2>你領到的錢<br>不一定都是基金賺的</h2>
+  <div class="note">
+    <div>・債券利息</div><div>・股票股利</div><div>・已實現資本利得</div><div>・<b class="g">基金本金</b></div>
+  </div>
+  <p style="margin:0 0 12px">配息率很高，不代表投資報酬很高。如果基金長期配得比賺得多，淨值就可能持續下降。</p>
+  <p class="quote">看配息，也要一起看淨值與總報酬。</p>
+</section>
+
+<section id="s2">
+  <p class="tag">02｜六類基金比較</p>
+  <h2>先看投資內容<br>再看收益從哪裡來</h2>
+  <div id="accs"></div>
+  <p style="color:var(--sub);font-size:14px">實際投資範圍、風險與配息政策，以各基金公開文件為準。</p>
+</section>
+
+<section id="s3">
+  <p class="tag">03｜同樣配息，結果可能不同</p>
+  <h2>配息率一樣<br>六年後的淨值不一樣</h2>
+  <div class="tw"><table>
+    <tr><th>示意基金</th><th>第1年淨值</th><th>第6年淨值</th></tr>
+    <tr><td>基金A</td><td>100</td><td>108</td></tr>
+    <tr><td>基金B</td><td>100</td><td>78</td></tr>
+  </table></div>
+  <p style="margin:16px 0" style="margin:0 0 12px">基金 B 的淨值下降了 22%。即使期間持續領到配息，持有部位的價值仍可能縮水。</p>
+  <div class="note">這是淨值變化示意，不是真實基金績效。單看淨值下降，不能判定配息一定來自本金；仍要查配息組成，並把期間配息一起納入總報酬計算。</div>
+</section>
+
+<section id="s4">
+  <p class="tag">04｜我平常怎麼陪客戶</p>
+  <h2>配置之後<br>也持續檢視</h2>
+  <p style="margin:0 0 12px">我會定期協助客戶檢視投資績效，分析市場趨勢與總體經濟變化，依據市場狀況，討論是否需要調整配置或進出場策略，陪伴客戶持續優化資產配置。</p><p style="margin:0 0 12px">諮詢前，可以先整理自己的現況：</p>
+  <div class="dark">
+    <h3>諮詢前・現況整理</h3>
+    <button class="copy" id="copyBtn" type="button">複製</button>
+    <div id="tpl">
+      <p>我目前可運用的資金：【金額】</p>
+      <p>我希望每月增加的現金流：【金額】</p>
+      <p>我每月的房貸、車貸或其他固定支出：【金額】</p>
+      <p>這筆資金預計多久不會用到：【時間】</p>
+      <p>如果帳戶價值下跌，我能接受的程度：【描述】</p>
+      <p>我最想先釐清的問題：【問題】</p>
+    </div>
+  </div>
+</section>
+
+<section id="s5">
+  <p class="tag">05｜兩個真實案例</p>
+  <h2>不同的家庭現況<br>有不同的配置需求</h2>
+  <h3 class="g" style="font-family:'Noto Serif TC',serif">案例一｜有本金，想增加現金流</h3>
+  <div class="note">這位客戶累計投入 140 萬，希望透過配息，減輕房貸、車貸等生活負擔。<br>規劃時，也增加了一些市值型標的。依這次分享的資料，目前帳戶價值約 192 萬，每月配息約 8,000 元。</div>
+  <div class="data"><div>累計投入<b>140萬元</b></div><div>目前帳戶價值<b>約192萬元</b></div><div>每月配息<b>約8,000元</b></div></div>
+  <h3 class="g" style="font-family:'Noto Serif TC',serif">案例二｜房產活化，雙薪家庭</h3>
+  <div class="note">這是一對剛迎接第一個孩子的夫妻，持有一間房產，也有車貸支出，希望減輕生活與房貸壓力。<br>透過房產活化規劃配息標的，也因規劃期間較長，增加了一些市值型標的。依這次分享的資料，累計投入 800 萬，目前帳戶價值約 830 萬，較投入增加約 30 萬，每月配息約 8 萬元。</div>
+  <div class="data"><div>累計投入<b>800萬元</b></div><div>目前帳戶價值<b>約830萬元</b></div><div>每月配息<b>約8萬元</b></div></div>
+  <div class="card" style="font-size:14.5px;color:var(--sub)"><p style="margin:0 0 12px">以上為個別真實案例，由 EM ROU 提供，並非報酬保證。未提供投資期間、完整資金進出與費用資料，因此不據此計算報酬率。配息金額與帳戶價值會變動，配息可能來自本金。</p><p style="margin:0">若房產活化涉及貸款，也需一併評估利息、還款支出，以及配息減少時的負擔能力。</p></div>
+</section>
+
+<section id="s6">
+  <p class="tag">ABOUT・EM ROU</p>
+  <h2>女子SPA養護者｜財務顧問</h2>
+  <p class="lead">陪你從了解現況開始</p>
+  <p class="quote">從照顧自己的身體，到掌握自己的財務，<br>讓每個女生都有選擇理想生活的底氣。✨</p>
+  <p style="margin:0 0 12px">2017 年，我踏入按摩相關產業，曾經為了增加收入，不斷用時間與體力換取金錢。創業期間遇上疫情、親人相繼離世，人生最艱難的時候，口袋甚至只剩下 28 元。</p><p style="margin:0 0 12px">那段時間，我一邊經營個人工作室，一邊研究自媒體與財務規劃。我逐漸明白，努力賺錢固然重要，但懂得管理金錢、配置資產，才是改善生活品質的關鍵。</p><p style="margin:0 0 12px">如今，我將多年女子芳療養護的經驗結合財商思維，希望陪伴更多女性在照顧身體的同時，提升經濟自主的能力，過上健康、富足且有選擇權的生活。</p>
+  <div class="three">
+    <div class="card"><b>破萬人次</b><span>泰式、女子SPA服務經驗</span></div>
+    <div class="card"><b>逆境翻轉</b><span>口袋只剩28$翻轉成立個人品牌</span></div>
+    <div class="card"><b>長期經營</b><span>女子身體養護＋財務規劃</span></div>
+  </div>
+</section>
+
+<section id="s7">
+  <p class="tag">Section 07</p>
+  <h2>我能幫你什麼</h2>
+  <div class="card svc main"><h3>月月現金流諮詢<span class="badge">主打</span></h3>協助你釐清現金流，以及想改變的財務現況。</div>
+  <div class="card svc"><h3>女子SPA養護</h3>透過專業芳香療癒與身體養護，陪伴女性舒緩日常壓力，找回身心平衡與生活品質。</div>
+  <div class="card svc"><h3>美體SPA經營方針</h3>從個人技術、品牌定位到客戶經營，協助美業工作者建立適合自己的長期經營方向。</div>
+</section>
+
+<section id="s8">
+  <h2>你可能卡在這幾件事</h2>
+  <div class="card">
+    <div class="q"><span>Q</span>網路諮詢真的安心嗎？</div>
+    <p style="margin:0 0 12px">你可能會擔心，在詐騙這麼多的時代，網路諮詢真的能安心嗎？你可以先滑滑我的 Instagram 版面，好好認識我、了解我，再決定是否進一步聊聊。</p><p style="margin:0 0 12px">我曾經太想要經濟獨立、財務自由，身上又扛著一個家，想破了頭想翻轉，也害怕遇人不淑。我走過的路，也許會和你產生共鳴。</p><p style="margin:0 0 12px">後來，我有了學習的機會，也有事業體支撐資產。我想把自己的知識、生活和成果，落地幫助從網路來找我的人。</p>
+    <div class="q" style="margin-top:22px"><span>Q</span>我真的有辦法改變嗎？</div>
+    <p style="margin:0 0 12px">如果連你都不相信自己有辦法改變，那誰又有理由全心地幫助你呢？</p><p style="margin:0 0 12px">我見過非常多的人，帶過上千個學員。只要你願意打開心，先從學習以及了解開始，甚至都不需要先拿出費用，你就開始在改變了。</p>
+  </div>
+</section>
+
+<section id="s9">
+  <h2>適合這樣的人</h2>
+  <ul class="ck">
+    <li>想增加每月穩定現金流的人。</li>
+    <li>想買房買車，先了解用錢順序的人。</li>
+    <li>努力工作存錢，資產卻沒增加，或想活化手上資產的人。</li>
+  </ul>
+  <div class="card" style="text-align:center;margin-top:28px">
+    <a class="cta line" id="mainCta" href="#">加入 EM ROU 官方＠本人親自回覆 →</a>
+    <p class="lead" style="margin:16px 0 0;font-size:15px">先聊聊你的現況，從了解開始、增加現金流、了解資產活化。</p>
+  </div>
+</section>
+</main>
+
+<a class="cta line float" id="floatCta" href="#">加入 EM ROU 官方＠本人親自回覆 →</a>
+
+<footer>
+  <b style="font:700 22px Montserrat,sans-serif">EM ROU</b>
+  <p style="margin:6px 0">女子SPA｜財商思維｜資產優化</p>
+  <p style="margin:6px 0">Instagram：<a href="https://www.instagram.com/emrou_spa/" target="_blank" rel="noopener">@emrou_spa</a></p>
+  <small>文中數字為個人經驗與個別案例，不代表每個人都能有相同結果。投資有風險，配息不代表報酬，亦不保證本金。本網站內容以一般金融教育為主，非個人化投資建議。</small>
+</footer>
+
+<script>
+// 請在此填入官方LINE網址（所有LINE按鈕共用）
+var LINE_URL = "https://lin.ee/6cZvza8";
+
+var funds=[
+["A","全球投資級別債券基金","主要投資：全球投資等級公司債。","信用品質、利率與匯率變動。"],
+["B","精選收益基金","主要投資：公債、公司債、房貸債等。","債種配置、信用與利率風險。"],
+["C","穩定月收益基金","主要投資：美國股票與各類債券。","股債比例與淨值波動。"],
+["D","收益增長基金","主要投資：全球股票與債券。","收益來源與資產成長表現。"],
+["E","收益成長基金","主要投資：美國股票、可轉債、非投資等級債。","股票波動與信用風險。"],
+["F","環球非投資等級債券基金","主要投資：全球非投資等級債。","較高潛在債息背後的違約風險。"]];
+var box=document.getElementById("accs");
+funds.forEach(function(f,i){
+  var d=document.createElement("div");d.className="acc";
+  d.innerHTML='<button type="button" aria-expanded="false" aria-controls="p'+i+'"><span class="ab">'+f[0]+'</span><span class="t">'+f[1]+'</span><span class="pm">＋</span></button>'+
+  '<div class="body" id="p'+i+'"><div><div class="inner"><p style="margin:0 0 10px">'+f[2]+'</p><div class="note" style="margin:0"><b class="g">觀察重點：</b>'+f[3]+'</div></div></div></div>';
+  d.querySelector("button").onclick=function(){
+    var o=d.classList.toggle("open");
+    this.setAttribute("aria-expanded",o);
+    this.querySelector(".pm").textContent=o?"－":"＋";
+  };
+  box.appendChild(d);
+});
+
+document.querySelectorAll("a.line").forEach(function(a){
+  if(LINE_URL){a.href=LINE_URL;a.target="_blank";a.rel="noopener";}
+  else a.addEventListener("click",function(e){e.preventDefault();});
+});
+
+document.getElementById("copyBtn").onclick=function(){
+  var txt=Array.prototype.map.call(document.querySelectorAll("#tpl p"),function(p){return p.textContent}).join("\n");
+  var done=function(){var t=document.getElementById("toast");t.classList.add("show");setTimeout(function(){t.classList.remove("show")},1600)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback)}else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){}document.body.removeChild(ta)}
+};
+
+var fl=document.getElementById("floatCta");
+new IntersectionObserver(function(en){fl.classList.toggle("hide",en[0].isIntersecting)},{threshold:.4}).observe(document.getElementById("mainCta"));
+document.querySelector(".avatar").onerror=function(){this.style.visibility="hidden"};
+</script>
+</body>
+</html>
